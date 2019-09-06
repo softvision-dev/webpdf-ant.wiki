@@ -8,6 +8,8 @@ Used dependencies:
  - [HttpClient](https://hc.apache.org/httpcomponents-client-4.5.x/)
  - [HttpMime](https://hc.apache.org/httpcomponents-client-4.5.x/httpmime/project-reports.html)
 
+[Jetbrains Annotations](https://www.jetbrains.com/help/idea/annotating-source-code.html)
+
 [JUnit](https://junit.org/junit4/project-info.html)
  - [JUnitParams](https://github.com/Pragmatists/JUnitParams)
 
