@@ -1,6 +1,6 @@
 To use this library, import the produced JAR to a project of your choice and add it to your ant classpath.
 ```xml
-<taskdef resource="net/webpdf/ant/antlib.xml" classpath="${basedir}/../webPDF-task-1.0.jar"/>
+<taskdef resource="net/webpdf/ant/antlib.xml" classpath="${basedir}/../webPDF-ant-2.0.0.jar"/>
 ```
 
 ## Tasks
